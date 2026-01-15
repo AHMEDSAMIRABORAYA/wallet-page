@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaPay Clone 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Section -->
+        <header class="main-header">
+            <div class="logo">InstaPay</div>
+            <div class="balance-card">
+                <span>Total Balance</span>
+                <h1>$ 56000</h1>
+            </div>
+        </header>
+
+        <!-- Quick Actions -->
+        <section class="actions">
+            <button class="action-btn" onclick="showAlert('Send')">Send Money</button>
+            <button class="action-btn" onclick="showAlert('Collect')">Receive</button>
+        </section>
+
+        <!-- Transactions -->
+        <section class="transactions">
+            <h3>Recent Transactions</h3>
+            <div class="transaction-item">
+                <div class="icon">🛒</div>
+                <div class="details">
+                    <p class="title">Supermarket</p>
+                    <p class="date">Jan 18, 2026</p>
+                </div>
+                <p class="amount negative">-44000.00</p>
+            </div>
+            <div class="transaction-item">
+                <div class="icon">💰</div>
+                <div class="details">
+                    <p class="title">Salary Deposit</p>
+                    <p class="date">Jan 01, 2026</p>
+                </div>
+                <p class="amount positive">+100,000.00</p>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
